@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset password</title>
+    <style>
+        body {
+            justify-content:center;
+            align-items:center; background-color:#ccc; display: block; height: 100vh;
+        }
+        form {
+            /* display: flex; */
+            width: 500px;
+            margin: 100px auto;
+            padding: 30px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+            background-color: white;
+            border-radius: 12px;
+        }
+        img {
+            display: block; margin-left: auto; margin-right: auto;
+        }
+        label {
+            font-size: 23px;
+        }
+        input {
+            width: 470px;
+            padding: 12px;
+            border: 1px solid #ccc;
+            margin: 15px 1px;
+        }
+        button {
+            color: white;
+            font-size: 20px;
+            width: 500px; padding: 15px; background-color: rgb(62, 219, 62); border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <form action="submit" method="post" ">
+        <img src="jpeg/As_Najm2.png" alt="logo" width="240px" height="auto" >
+        <h2 style="text-align: center;">Reset Password</h2>
+        <label for="Email">
+            Email Address:
+        </label>
+        <input type="text" name="Email">
+        <a href="reset_password.php"><button>Submit</button></a>
+</body>
+</html>
